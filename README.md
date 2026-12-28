@@ -5,7 +5,7 @@ Estudante de Análise e Desenvolvimento de Sistemas na Faculdade Dom Bosco.
 
 Construo aplicações web, APIs e integrações. No trabalho, participo de sistemas para acompanhar servidores, domínios e serviços. Nos projetos pessoais, gosto de levar uma ideia até o produto: autenticação, banco, interface, testes e publicação.
 
-[LinkedIn](https://www.linkedin.com/in/thomaswtrindade/) · [Minha Carteira](https://minha-carteira-devwill1.vercel.app) · [Clima](https://thomastrindade.github.io/Clima/) · [Portal de notícias](https://thomastrindade.github.io/projeto_fullstak_portal-de-noticias/)
+[LinkedIn](https://www.linkedin.com/in/thomaswtrindade/) · [Clima](https://thomastrindade.github.io/Clima/) · [Portal de notícias](https://thomastrindade.github.io/projeto_fullstak_portal-de-noticias/)
 
 ---
 
@@ -29,9 +29,9 @@ Tenho interesse em backend, segurança de APIs, DevSecOps e no uso de IA para mo
 
 ## Projeto em destaque
 
-### [Minha Carteira](https://minha-carteira-devwill1.vercel.app)
+### Minha Carteira
 
-Monitor educacional da carteira de ações da B3. Cada pessoa tem a própria conta, a própria carteira e o mercado no mesmo lugar.
+Monitor educacional da carteira de ações da B3. Cada pessoa tem a própria conta, a própria carteira e o mercado no mesmo lugar. O código está em repositório privado.
 
 - Cotações, resultado contra o preço médio e mapa de calor
 - Gráfico de candles com SMA, EMA, IFR, MACD e Bandas de Bollinger
@@ -47,8 +47,7 @@ Decisões que levo desse projeto:
 - Limite de API entra no produto: cache compartilhado e atualização no horário de pregão
 - Testes unitários, testes de ponta a ponta e acessibilidade desde o começo
 
-Projeto educacional. As cotações têm atraso e nada ali é recomendação de investimento.  
-Conta demo no site: `demo@minha-carteira.app`
+Projeto educacional. As cotações têm atraso e nada ali é recomendação de investimento.
 
 ## Projetos públicos
 
